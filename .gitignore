@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.live/
+*.egg-info/
+build/
+dist/
+
+# Camera recordings may contain biometric data. Keep them local by default.
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
